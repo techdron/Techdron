@@ -1,11 +1,11 @@
 ## Hi there, im developer/> 👋 
 
 ### Areaservus.space PorterUi 
-[![Telegram](https://img.shields.io/badge/Telegram-%230068FF.svg?logo=Telegram&logoColor=white)](https://t.me/areaservus)
+
 ![Porter Backup](https://freesoft.ru/storage/images/827/8266/826551/826551_logo.png)
 # Porter Backup
 [![Telegram](https://img.shields.io/badge/Telegram-%230068FF.svg?logo=Telegram&logoColor=white)](https://t.me/areaservus)
-## 🌐 Socials:
+## 🌐 my Socials net's:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/andrew_tetekin) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/andrew-tetekin) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@@andreastekin) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/techdron) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pelmenev13@gmail.com) [![Telegram](https://img.shields.io/badge/Telegram-0088CC?logo=Telegram&logoColor=white)](https://t.me/andrewtetekin)
 
 
